@@ -86,15 +86,7 @@ npm start
 ## Database Schema
 
 Key design decisions:
-- `TenantID` (auto-increment INT) is the primary key — SSN stored as a unique indexed field, never exposed in list endpoints
+- `TenantID` (auto-increment INT) is the primary key — SSN is stored as a unique indexed field, never exposed in list endpoints
 - Connection pooling via `mysql.connector.pooling` for production-grade performance
 - Cascading deletes ensure referential integrity across Lease → ServiceRequest, HasPayment, Holds
-- `LateFeePolicy` keeps history of policy changes rather than overwriting
-
----
-
-## Resume Bullets
-
-> *"Built a full-stack rental property management system using React, Flask, and MySQL, featuring automated late-fee billing via SQL triggers and scheduled jobs, dynamic tenant ledger updates, and a normalized relational schema with cascading FK constraints."*
-
-> *"Implemented a connection-pooled Flask REST API with 12 endpoints, SSN input validation, structured logging, and environment-based configuration — serving a React frontend with Tailwind CSS."*
+- `LateFeePolicy` keeps a history of policy changes rather than overwriting

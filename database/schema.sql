@@ -1,8 +1,3 @@
--- ============================================================
--- Rental Property & Tenant Management System
--- Schema v2 — cleaned, TenantID replaces SSN as PK
--- ============================================================
-
 CREATE DATABASE IF NOT EXISTS tenant_management;
 USE tenant_management;
 
